@@ -1,5 +1,13 @@
 # Kubernetes Assignment: Multi-Tier Architecture on Google Cloud (GKE)
 
+## Project Deliverables & Links
+
+*   **Code Repository URL**: [GitHub Repository Link](https://github.com/KamalNagarro/kubectl-assignment)
+*   **Docker Hub Registry URL**: [Docker Hub Repository Link](https://hub.docker.com/r/11628220/gke-python-api)
+*   **Screen Recording Verification Video**: [Screen Recording Walkthrough](https://nagarro-my.sharepoint.com/:v:/p/kamal_kumar/IQDLO2GOqlPbQ6VthwpHKbOOAXUQhr0aU8RCufnLPOem3_k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=c3Uila)
+
+---
+
 This repository contains the complete implementation, containerization setup, and Kubernetes manifests for a 2-tier application deployed on **Google Kubernetes Engine (GKE)**.
 
 ---
