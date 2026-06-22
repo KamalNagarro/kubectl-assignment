@@ -79,10 +79,10 @@ graph TD
 cd app
 
 # Build the Docker image
-docker build -t <your-dockerhub-username>/gke-python-api:v1.0.0 .
+docker build -t 11628220/gke-python-api:v1.0.0 .
 
 # Push the Docker image
-docker push <your-dockerhub-username>/gke-python-api:v1.0.0
+docker push 11628220/gke-python-api:v1.0.0
 ```
 *(Update `image: python:3.11-slim` in `k8s/app-deployment.yaml` with your actual image path before applying.)*
 
@@ -119,5 +119,5 @@ docker push <your-dockerhub-username>/gke-python-api:v1.0.0
   # Find External IP of Ingress
   kubectl get ingress app-ingress
   # Curl the records endpoint
-  curl http://<INGRESS_EXTERNAL_IP>/api/records
+  curl http://<INGRESS_EXTERNAL_IP>/api/records (http://8.233.96.225/api/records)
   ```
